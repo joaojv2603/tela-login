@@ -1,0 +1,71 @@
+/* Fundo geral */
+body {
+    background: #000;       /* fundo preto */
+    color: #f1f1f1;         /* texto claro */
+    font-family: Arial, sans-serif;
+}
+
+/* Card */
+.card {
+    background: #111;       /* card preto suave */
+    border-radius: 12px;
+    color: #f1f1f1;
+    border: 1px solid #333;
+}
+
+/* Inputs */
+.form-control {
+    background: #222;
+    border: 1px solid #444;
+    color: #f1f1f1;
+}
+
+.form-control:focus {
+    background: #222;
+    color: #fff;
+    border-color: #666;
+    box-shadow: none;
+}
+
+/* Labels e textos */
+.form-label,
+.form-text,
+p,
+h2,
+h3 {
+    color: #f1f1f1 !important;
+}
+
+/* Botões */
+.btn-primary {
+    background: #0d6efd;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #0b5ed7;
+}
+
+.btn-success {
+    background: #198754;
+}
+
+.btn-danger {
+    background: #dc3545;
+}
+
+/* Alertas */
+.alert {
+    border-radius: 8px;
+}
+
+/* Links */
+a {
+    color: #0d6efd;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #4da3ff;
+}
+    
